@@ -1,0 +1,9 @@
+{
+    "version": "1.0",
+    "services": {
+        "web": {
+            "command": "nginx -g 'daemon off;'",
+            "port": 80
+        }
+    }
+}
